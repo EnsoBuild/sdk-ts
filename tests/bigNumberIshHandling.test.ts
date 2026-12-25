@@ -27,7 +27,9 @@ describe("BigNumberIsh Handling", () => {
   };
 
   beforeAll(() => {
-    mock = new MockAdapter(axios);
+    mock = new MockAdapter(
+      axios as unknown as ConstructorParameters<typeof MockAdapter>[0],
+    );
   });
 
   beforeEach(() => {
